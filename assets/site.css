@@ -46,7 +46,8 @@ p{color:var(--dim);max-width:66ch}
 .trio .eyebrow{color:var(--gold);letter-spacing:.09em}
 .trio .eyebrow:before{display:none}
 .gallery{margin-top:2rem}
-figure img{display:block;width:100%;height:auto;border:1px solid #314152;border-radius:22px;background:var(--panel)}
+figure img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:50% 34%;border:1px solid #314152;border-radius:22px;background:var(--panel)}
+figure img.specimens{object-position:50% 77%}
 figcaption{padding:.85em 0;color:var(--dim);font-size:.95rem}
 figcaption strong{font-size:1.12rem;display:block;color:white}
 footer{padding:2rem 0}
